@@ -1,0 +1,33 @@
+# Osman Jimenez
+
+> Ingeniero de Sistemas y desarrollador de software senior en Colombia. Perfil profesional y catálogo público de proyectos personales de Osman Jimenez.
+
+Este repositorio contiene el README público del perfil de GitHub. La web profesional es osmanjimenez.dev y las publicaciones técnicas del blog tienen su propio portal. Las fichas de proyectos enlazadas a continuación son fuentes públicas; no describen sistemas internos del empleo.
+
+## Perfil profesional
+
+- [Perfil de GitHub](https://github.com/OsmanJimenez): Repositorios públicos y presentación profesional.
+- [README del perfil](https://github.com/OsmanJimenez/OsmanJimenez): Trayectoria, tecnologías, productos y experimentos personales.
+- [Portafolio profesional](https://osmanjimenez.dev/): Perfil, experiencia, educación, proyectos y formación.
+- [Experiencia](https://osmanjimenez.dev/experiencia/): Trayectoria profesional pública.
+- [Habilidades](https://osmanjimenez.dev/habilidades/): Catálogo de conocimientos aplicados por área.
+
+## Ecosistema de software
+
+- [Orbit](https://orbit.osmanjimenez.dev/): Workspace multipestaña de aplicaciones web independientes.
+- [Aivora](https://osmanjimenez.dev/proyectos/aivora/): Gestión de conocimiento, skills, reglas y herramientas para agentes.
+- [Trazena](https://osmanjimenez.dev/proyectos/trazena/): Gestión local-first de conocimiento y documentos jerárquicos.
+- [Ritvena](https://osmanjimenez.dev/proyectos/ritvena/): Edición modular de vídeo y audio en el navegador.
+- [Markora](https://osmanjimenez.dev/proyectos/markora/): Editor Markdown con vista previa, diagramas y persistencia local.
+- [Fluxen](https://osmanjimenez.dev/proyectos/fluxen/): Procesamiento local de documentos, PDF, imágenes y otros archivos.
+- [Identra](https://osmanjimenez.dev/proyectos/identra/): Servicio de identidad y autenticación centralizada.
+- [Catálogo de proyectos](https://osmanjimenez.dev/proyectos/): Todas las fichas con descripción y tecnologías utilizadas.
+
+## Publicaciones
+
+- [Blog técnico](https://blog.osmanjimenez.dev/): Arquitectura de software, ingeniería web, inteligencia artificial, infraestructura y herramientas digitales.
+- [Archivo de publicaciones del portafolio](https://osmanjimenez.dev/publicaciones/): Artículos técnicos alojados en el propio portafolio.
+
+## Optional
+
+- [llms.txt del portafolio](https://osmanjimenez.dev/llms.txt): Índice curado de contenidos profesionales y fichas canónicas.
